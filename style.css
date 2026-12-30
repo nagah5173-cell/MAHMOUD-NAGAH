@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"Segoe UI",Tahoma,sans-serif;line-height:1.9;color:#eaf6f6;background:#0c2233 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' fill='none' stroke='%232dd4bf' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M0 40H50L70 60V110M160 120H120L100 100V30L80 10V0M30 160V130L50 110'/%3E%3Ccircle cx='70' cy='115' r='5'/%3E%3Ccircle cx='50' cy='105' r='5'/%3E%3Crect x='115' y='45' width='30' height='30'/%3E%3C/svg%3E")}
+header{position:sticky;top:0;direction:ltr;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 24px;background:#071622;border-bottom:3px solid #2dd4bf}
+nav{display:flex;direction:rtl;flex-wrap:wrap;gap:6px}
+header strong{font-size:1.4rem;color:#ffd166}
+a{color:#5eead4}
+nav a{text-decoration:none;color:#eaf6f6;padding:4px 12px;border-radius:6px}
+nav a:hover,nav a.active{background:#2dd4bf;color:#071622}
+main{max-width:1000px;margin:auto;padding:24px}
+section{background:#102c40;border-radius:12px;padding:28px;margin-bottom:24px}
+.hero{text-align:center;background:none;padding:70px 10px}
+h1{font-size:clamp(2rem,6vw,3.5rem);color:#ffd166}
+h2{color:#5eead4;margin-bottom:12px}
+ul{padding-right:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:16px}
+article{border-right:4px solid #2dd4bf;background:#0a1f2f;padding:14px}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:8px}
+label{display:block;margin:10px 0}
+input,textarea{display:block;width:100%;padding:10px;border-radius:6px;border:1px solid #5eead4;font:inherit}
+.btn{display:inline-block;margin-top:14px;padding:10px 26px;border:0;border-radius:8px;background:#ffd166;color:#071622;font-family:inherit;font-size:1rem;font-weight:bold;text-decoration:none;cursor:pointer}
+footer{text-align:center;padding:20px;background:#071622}
+header strong{display:flex;direction:rtl;align-items:center;gap:10px}
+header img{width:52px;height:52px}
